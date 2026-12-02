@@ -39,7 +39,7 @@ A simple interactive phone book application built with Python. This project allo
 4. Run the application:
 
    ```bash
-   python phone_book.py
+   python clone https://github.com/Love-Code1423/data-engineering-journey/blob/main/python/phone_book.py
    ```
 
 ## Example
