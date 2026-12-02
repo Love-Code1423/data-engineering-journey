@@ -27,7 +27,7 @@ A simple interactive phone book application built with Python. This project allo
 2. Clone this repository:
 
    ```bash
-   git clone 
+   git clone python/phone_book.py
    ```
 
 3. Navigate to the project directory:
